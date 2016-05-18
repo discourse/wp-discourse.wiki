@@ -1,1 +1,0 @@
-###Incorrect SSO configuration has locked you out of your forum
