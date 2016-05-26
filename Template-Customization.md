@@ -154,8 +154,8 @@ function discourse_publish_format( $input ) {
 	ob_start();
 	?>
 
-        <!-- Add your code here. This example changes the original `<small>` tags to `<strong>` and adds the featured image to the post -->
-	<strong>Originally published at: {blogurl}</strong><br>{featuredimage}{excerpt}
+        <!-- Add your code here. This example changes the original `<small>` tags to `<strong>` -->
+	<strong>Originally published at: {blogurl}</strong><br>{excerpt}
 
     <?php
 	$output = ob_get_clean();
