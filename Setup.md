@@ -1,6 +1,6 @@
 ##Common Settings
 
-After installing and enabling the plugin, go to the plugin's settings page (found under `Settings->Discourse` on the WordPress dashboard.) To connect your WordPress site to your Discourse forum fill in the values for:
+After installing and enabling the plugin, go to the plugin's settings page (found under `Settings\Discourse` on the WordPress dashboard.) To connect your WordPress site to your Discourse forum fill in the values for:
 
 - **Discourse URL** (the base URL of your Discourse site)
 - **API Key** (found under `Admin->API` of your Discourse site)
