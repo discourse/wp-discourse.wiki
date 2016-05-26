@@ -5,11 +5,11 @@ The **WP Discourse** plugin acts as an interface between a WordPress site and a 
 
 ### Install the WP Discourse plugin
 
-#### Using the Plugin manager from your `wp-admin`:
+**Using the Plugin manager from your `wp-admin`:**
 
 Download the [latest release](https://github.com/discourse/wp-discourse/releases) and upload it in the WordPress admin from Plugins > Add New > Upload Plugin.
 
-#### Using Composer:
+**Using Composer:**
 
 If you're using Composer to manage WordPress, add WP-Discourse to your project's dependencies. Run:
 
