@@ -1,6 +1,6 @@
 **Welcome to the wp-discourse wiki!**
 
-This WordPress plugin allows you to **use Discourse as a community engine for your WordPress blog**.
+This WordPress plugin allows you to **use Discourse as a community engine for your WordPress website**.
 
 ## Features
 
