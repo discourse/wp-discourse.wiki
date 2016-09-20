@@ -15,11 +15,6 @@ function my_custom_redirect( $redirect ) {
 	return $redirect;
 }
 ```
-
-###Use the WooCommerce login page
-
-Currently, there is some WooCommerce support build into the plugin. To use the WooCommerce `my-account` page as the login page, all you need to do is enter `/my-account` into the Discourse `Path to your login page` setting.
-
 ###Customize any text displayed by the plugin
 
 To override any of the text strings displayed by the plugin, find the exact string that you wish to override and use it to create a function similar to this one in your `functions.php` file:
