@@ -1,3 +1,5 @@
+**Note:** this page needs to be updated to reflect changes made in the 1.0.0 release of the plugin.
+
 The html templates used for publishing posts on Discourse and for displaying comments on WordPress can be customized in your theme. This is done by hooking into the filters that are applied to each template.
 
 ###The available filters and their associated html
