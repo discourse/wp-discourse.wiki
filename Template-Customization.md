@@ -1,8 +1,8 @@
 The html templates used for publishing posts on Discourse and for displaying comments on WordPress can be customized in your theme. This is done by hooking into the filters that are applied to each template.
 
-###The available filters and their associated html
+### The available filters and their associated html
 
-####discourse_replies_html
+#### discourse_replies_html
 The `discourse_replies_html` filter is applied to the html that wraps around the entire comments section. The default html for this section is:
 ```html
 <div id="comments" class="comments-area">
@@ -44,7 +44,7 @@ function custom_discourse_replies( $input ) {
 add_filter( 'discourse_replies_html', 'custom_discourse_replies' );
 ```
 
-####discourse_no_replies
+#### discourse_no_replies
 
 The `discourse_no_replies_html` filter is applied to the html that is returned when there are no replies to the post.
 
@@ -84,7 +84,7 @@ function custom_discourse_no_replies( $input ) {
 add_filter( 'discourse_no_replies_html', 'custom_discourse_no_replies' );
 ```
 
-####discourse_comment_html
+#### discourse_comment_html
 
 The `discourse_comment_html` filter is applied to the html that is used to display individual comments on the WordPress site.
 
@@ -162,7 +162,7 @@ function custom_discourse_comment( $input ) {
 add_filter( 'discourse_comment_html', 'custom_discourse_comment' );
 ```
 
-####discourse_publish_format_html
+#### discourse_publish_format_html
 
 The `discourse_publish_format_html` filter is applied to the html that is used to display the WordPress post on the Discourse site.
 
