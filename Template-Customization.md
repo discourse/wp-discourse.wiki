@@ -195,7 +195,7 @@ function discourse_publish_format( $input ) {
 add_filter( 'discourse_publish_format_html', 'discourse_publish_format' );
 ```
 
-####discourse_participant_html
+#### discourse_participant_html
 
 The `discourse_participant_html` filter is applied to the html that displays information about who has commented on a post.
 
