@@ -1,4 +1,4 @@
-###Common Settings
+### Common Settings
 
 After installing and enabling the plugin, go to the plugin's settings page (found under `Settings\Discourse` on the WordPress dashboard.) To connect your WordPress site to your Discourse forum fill in the values for:
 
@@ -9,17 +9,17 @@ The `Publishing username` setting has a default value of `system`. As long as yo
 
 With these settings in place, scroll to the bottom of the wp-discourse settings page and click on `Save Changes`. This should generate a notice telling that you are now connected to Discourse.
 
-###Publishing Settings
+### Publishing Settings
 
 The `Published category` setting sets the default Discourse category into which your WordPress posts will be published. This can be adjusted for each individual post.
 
 `Force category update` updates the plugin's list of categories that are available on the Discourse site.
 
-###Comment Settings
+### Comment Settings
 
 To enable Discourse comments on your WordPress site select the `Use Discourse Comments` checkbox. To control _which_ comments appear on your site, adjust the settings for `Min number of replies`, `Min score of posts`, `Min trust level`, `Bypass trust level score`, and `Only import comments liked by a moderator`.
 
-###Single Sign On (SSO) Settings
+### Single Sign On (SSO) Settings
 
 Check the `Enable SSO` checkbox to enable single sign on between your WordPress site and your Discourse forum. For SSO to work, the value for the `SSO Secret Key` setting must match the value for `sso secret` that is entered on your Discourse.
 
