@@ -1,4 +1,4 @@
-###Use a custom login page
+### Use a custom login page
 
 The default WordPress login page is found at `wp-login.php`. To use a custom login page when SSO is enabled, enter the path to your login page in the `Path to your login page` setting. For example, if your login form is on your homepage enter `/`, if your login form is on the `my-account` page enter `/my-account`.
 
@@ -15,7 +15,7 @@ function my_custom_redirect( $redirect ) {
 	return $redirect;
 }
 ```
-###Customize any text displayed by the plugin
+### Customize any text displayed by the plugin
 
 To override any of the text strings displayed by the plugin, find the exact string that you wish to override and use it to create a function similar to this one in your `functions.php` file:
 
